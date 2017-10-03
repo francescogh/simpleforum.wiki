@@ -21,3 +21,9 @@ I used and rapidly configured the one provided by Yii
 5) **Voting system**
 I used jQuery and Ajax in order to do that. I reused the same sub-view for both the thread view and the post view.
 I'd make it a widget in order to make it more easily reusable, and put the static resources in an asset bundle. So far I took PHP code and Javascript code separate.
+6) **Thread view counters**
+Done. I used cookies; however I didn't have time to deal with the scenario with disabled cookies at best.
+7) **Spam prevention to forms**
+If I've had time, I'd develop
+    * a no captcha recaptcha validation
+    * a feature to unallow the user to write more that 1 message every {aShortTime} and more than {N} messages each day
