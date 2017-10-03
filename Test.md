@@ -26,4 +26,7 @@ Done. I used cookies; however I didn't have time to deal with the scenario with 
 7) **Spam prevention to forms**
 If I've had time, I'd develop
     * a no captcha recaptcha validation
-    * a feature to unallow the user to write more that 1 message every {aShortTime} and more than {N} messages each day
+    * a feature to unallow the user to write more that 1 message every {aShortTime} and more than {N} messages each day.
+
+Further considerations:
+I'm aware that the code is not everywhere well commented.
