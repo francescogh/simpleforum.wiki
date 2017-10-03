@@ -29,4 +29,4 @@ If I've had time, I'd develop
     * a feature to unallow the user to write more that 1 message every {aShortTime} and more than {N} messages each day.
 
 Further considerations:
-I'm aware that the code is not everywhere well commented.
+* I'm aware that the code is not everywhere well commented.
